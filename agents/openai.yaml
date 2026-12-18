@@ -1,0 +1,4 @@
+interface:
+  display_name: "Origin 智能科研绘图助手"
+  short_description: "整理多来源实验数据，选择合适图形并用 Origin 批量绘制可编辑科研图"
+  default_prompt: "使用 $origin-scientific-plotting 整理这批实验数据，选择合适的图形并导出 Origin 工程和高清图片。"
